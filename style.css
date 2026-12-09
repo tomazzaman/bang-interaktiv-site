@@ -157,6 +157,25 @@ footer {
 footer a { color: var(--muted); }
 
 
+/* The founder's portrait and video: full content width, the band's corners. */
+
+.media { margin: 1.25rem 0; }
+.portrait { margin-top: 1rem; }
+.media img, .media video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+  background: var(--band);
+}
+.media figcaption {
+  margin-top: 0.5rem;
+  font: 500 0.75rem/1.5 var(--mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 /* The company's registered details. */
 
 dl {
